@@ -1,0 +1,7 @@
+gradio
+torch
+diffusers>=0.33.0
+transformers
+accelerate
+sentencepiece
+protobuf
