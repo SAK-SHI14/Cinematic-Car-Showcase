@@ -1,7 +1,7 @@
 gradio
 torch
-diffusers>=0.33.0
+diffusers
 transformers
-accelerate
 sentencepiece
-protobuf
+accelerate
+scipy

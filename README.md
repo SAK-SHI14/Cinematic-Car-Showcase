@@ -10,20 +10,26 @@ pinned: false
 license: apache-2.0
 ---
 
-# 🏎️ CarWan: Cinematic Car Showcase
+[![](https://huggingface.co/datasets/huggingface/badges/resolve/main/deploy-to-spaces-lg.svg)](https://huggingface.co/new-space?template=gradio)
+
+# 🏎️ CarWan: Cinematic Showcase
 
 **Powered by Wan2.1-T2V-1.3B | The Ultimate Automotive Branding Tool**
 
 CarWan is a specialized video generation tool designed for automotive enthusiasts, designers, and marketers. It uses state-of-the-art AI to create cinematic, commercial-grade videos of any car model or concept.
 
-## 🌟 Capabilities
-- **Global Car Database**: Generate videos for real-world models (Ferrari, Tesla, Ford, etc.) or custom concepts.
-- **Cinematic Branding**: Automatically applies professional lighting, dynamic camera angles, and high-fidelity rendering styles (Unreal Engine 5 look).
-- **Video Architecture**: Visualizes detailed exteriors and design features.
+## 🌟 Pro Features
+- **Industry Ready Controls**:
+    - **Negative Prompt**: Exclude unwanted elements (e.g., "blurry", "cartoon").
+    - **Guidance Scale**: Precise control over prompt adherence.
+    - **Inference Steps**: Adjustable quality vs. speed.
+    - **Seed Control**: Reproducible results for commercial campaigns.
+- **Cinematic Branding**: Automatically applies professional lighting and camera angles.
+- **Global Car Database**: Generate videos for real-world models or custom concepts.
 
 ## 🎨 Design
 - **Dark Mode**: Sleek, professional interface.
-- **Pastel Accents**: Modern, high-contrast aesthetic.
+- **Glassmorphism UI**: modern translucent panels.
 
 ## 🚀 How to Run
 This space requires a **GPU** to run (e.g., Nvidia T4 or A10G).
